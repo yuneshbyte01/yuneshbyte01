@@ -1,21 +1,34 @@
-# Hi, I’m Yunesh Timsina
+# Yunesh Timsina
 
-**Java Backend Developer & BSc IT Student · Kathmandu, Nepal**
+**Software Engineer | Java Backend Developer**  
+Kathmandu, Nepal · Final-year BSc IT student, expected graduation 2027
 
-I build REST APIs with Java, Spring Boot, and PostgreSQL. I’m especially interested in backend architecture, secure APIs, and making sure systems behave correctly when requests are retried or arrive at the same time.
+I build secure REST APIs and relational databases with Java, Spring Boot, and PostgreSQL. I’m particularly interested in backend architecture, authentication, and keeping data consistent when requests run concurrently.
 
-At KK Smartways, I helped migrate a dental clinic system from JSP to Angular and refactored Spring Boot controllers into JSON REST APIs. I also helped integrate the new frontend and test and debug the API flows.
+## Experience
+
+**Software Development Intern · KK Smartways Pvt. Ltd.**  
+Lalitpur, Nepal · Dec 2025 – Feb 2026
+
+- Migrated modules of a dental clinic management system from JSP to Angular and integrated them with Spring Boot APIs.
+- Refactored backend controllers to return JSON REST responses. Helped debug integration issues, test the application, and improve API performance.
 
 ## Selected projects
 
-| Project | What it shows |
+| Project | What I built |
 | --- | --- |
-| [HamroPaisa · Digital Wallet API](https://github.com/yuneshbyte01/digital-wallet-api) | A double-entry ledger, atomic transfers, and idempotent requests that prevent duplicate debits on retry. |
-| [Spring Auth Template](https://github.com/yuneshbyte01/spring-auth-template) | A reusable starting point for authentication in Spring Boot applications. |
-| [FixMate](https://github.com/yuneshbyte01/FixMate-HomeServiceApp) | A home-service application project. |
-| [Hamro Chalchitraghar](https://github.com/yuneshbyte01/hamro-chalchitraghar-backend) | The backend for a movie-booking project. |
+| [HamroPaisa · Digital Wallet API](https://github.com/yuneshbyte01/digital-wallet-api) | A Spring Boot and PostgreSQL backend for peer-to-peer transfers. I implemented a double-entry ledger, transaction management, optimistic locking, and role-based access with JWT. |
+| [Spring Auth Template](https://github.com/yuneshbyte01/spring-auth-template) | A reusable Spring Security module with JWT authentication, refresh tokens, and role-based authorization for REST endpoints. |
+| [Hamro Chalchitraghar · Movie Ticket Booking](https://github.com/yuneshbyte01/hamro-chalchitraghar-backend) | REST APIs for scheduling, seat management, and ticket booking, backed by a normalized PostgreSQL schema and a layered architecture. |
+| **Budget Buddy · Personal Finance App** | A React Native and Firebase app for tracking income, expenses, budgets, and subscriptions, with real-time data sync. |
 
-**Core stack:** Java, Spring Boot, Spring Security, REST, PostgreSQL, Hibernate/JPA  
-**Testing and tooling:** JUnit 5, Mockito, MockMvc, Testcontainers, Git
+## Technical skills
 
-[LinkedIn](https://www.linkedin.com/in/yunesh-timsina/) · [Portfolio](https://www.yuneshtimsina.com.np/)
+- **Backend:** Java (primary), Spring Boot, Spring Security, REST APIs, PostgreSQL, Hibernate/JPA
+- **Testing and tooling:** JUnit 5, Mockito, MockMvc, Testcontainers, Postman, Git, Docker Compose, Swagger/OpenAPI
+- **Complementary skills:** TypeScript (secondary), JavaScript, Angular, React Native
+- **Currently learning:** AWS EC2 and S3, GitHub Actions for CI/CD, and AI-enabled development with the OpenAI API and MCP
+
+**Education:** BSc in Information Technology, Presidential Graduate School (affiliated with Westcliff University).
+
+[Portfolio](https://www.yuneshtimsina.com.np/) · [LinkedIn](https://www.linkedin.com/in/yunesh-timsina/)
